@@ -1,0 +1,257 @@
+/* --- 1. RESET DAN DASAR --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Warna Brand CV Rajut Karya (Diambil dari nuansa benang atau alami) */
+  --primary-color: #a0522d; /* Sienna (Cokelat Tanah/Rajut) */
+  --secondary-color: #6b8e23; /* Olive Drab (Hijau Daun) */
+  --text-color: #333;
+  --light-bg: #f5f5dc; /* Beige/Krem */
+  --dark-bg: #5c4033; /* Cokelat Gelap */
+}
+
+body {
+  font-family: "Georgia", serif; /* Font lebih klasik */
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--light-bg); /* Background krem */
+}
+
+.container {
+  width: 85%; /* Sedikit lebih lebar */
+  max-width: 1200px;
+  margin: auto;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+/* --- 2. HEADER DAN NAVIGASI (FINAL REVISI UNTUK LOGO IMAGE) --- */
+header {
+  background: var(--dark-bg);
+  color: white;
+  padding: 1.5rem 0;
+  border-bottom: 3px solid var(--primary-color);
+
+  /* PENGATURAN FLEXBOX UNTUK CENTER */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header .logo {
+  /* Logo container */
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* KODE BARU UNTUK LOGO GAMBAR */
+header .logo img {
+  /* Mengatur ukuran logo */
+  height: 60px; /* Tinggi logo agar lebih terlihat */
+  width: auto;
+
+  /* Mengubah warna logo agar kontras dengan background cokelat tua. 
+       Filter ini sering digunakan untuk mengubah logo gelap menjadi terang/putih. */
+  filter: brightness(0) invert(1) drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+}
+
+/* KODE LAMA untuk h1 yang sekarang tidak dipakai lagi, namun tetap dipertahankan sebagai placeholder */
+header .logo h1 {
+  /* float: left; <-- DIHAPUS */
+  color: white;
+  font-size: 26px;
+  /* padding-left: 20px; <-- DIHAPUS/DISETEL ULANG */
+}
+/* AKHIR KODE LAMA h1 */
+
+header nav {
+  /* float: right; <-- DIHAPUS */
+  margin: 0;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin: 0 15px; /* Menyesuaikan jarak horizontal antar menu */
+  padding-bottom: 5px;
+  transition: color 0.3s;
+}
+
+header nav a:hover,
+header nav a.active {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+/* --- 3. FOOTER --- */
+footer {
+  background: var(--dark-bg);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 40px;
+}
+
+/* --- 4. BUTTONS DAN UTILITY --- */
+.button {
+  display: inline-block;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px; /* Tombol lebih lembut */
+  transition: background-color 0.3s;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.button.primary {
+  background: var(--primary-color);
+  color: white;
+  border: 2px solid var(--primary-color);
+}
+
+.button.primary:hover {
+  background: #8b4513; /* Sedikit lebih gelap */
+}
+
+.button.secondary {
+  background: none;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.button.secondary:hover {
+  background: var(--primary-color);
+  color: white;
+}
+
+/* --- 5. SECTION KHUSUS (INDEX.HTML) --- */
+#hero {
+  background: #fff8e6; /* Warna yang sangat lembut */
+  text-align: center;
+  padding: 120px 20px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+#hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: var(--dark-bg);
+}
+
+#services-summary h3,
+#cta-simple h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--dark-bg);
+}
+
+.service-cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  text-align: center;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+/* --- 6. SECTION KHUSUS (ABOUT.HTML) --- */
+.content-block {
+  margin-bottom: 40px;
+  padding: 25px;
+  border-left: 5px solid var(--secondary-color); /* Garis pemisah hijau */
+  background: white;
+  border-radius: 5px;
+}
+
+.vision-mission {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.vision-mission div {
+  flex: 1;
+}
+
+.vision-mission ul {
+  list-style: square; /* Mengganti bullet point */
+  padding-left: 20px;
+}
+
+/* --- 7. FORM KONTAK (CONTACT.HTML) --- */
+.contact-form-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* --- 8. RESPONSIVITAS SEDERHANA (REVISI) --- */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  /* Hapus semua float: none; dan text-align: center; pada elemen header */
+  /* Ini sudah diurus oleh Flexbox di atas */
+  header .logo h1,
+  header nav {
+    /* float: none; DIHAPUS */
+    /* text-align: center; DIHAPUS */
+    width: 100%;
+  }
+
+  header nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .service-cards,
+  .vision-mission {
+    flex-direction: column;
+  }
+
+  #hero {
+    padding: 80px 10px;
+  }
+}

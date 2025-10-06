@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Rajut Karya - Hubungi Kami</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <script src="js/script.js"></script>
+  <body>
+    <header class="clearfix">
+      <div class="logo"><h1>CV RAJUT KARYA</h1></div>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Kami</a>
+        <a href="services.html">Layanan & Makloon</a>
+        <a href="contact.html" class="active">Kontak</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1>Hubungi Kami</h1>
+
+      <section class="contact-info">
+        <p>
+          Kami siap menjadi mitra produksi rajut Anda. Silakan hubungi tim kami
+          untuk konsultasi makloon atau pertanyaan mengenai koleksi siap beli.
+        </p>
+
+        <div class="details">
+          <p>
+            <strong>Alamat Kantor:</strong> Jl. Sudirman No. 123, Kembaran,
+            Banyumas, Indonesia (Pusat Produksi)
+          </p>
+          <p><strong>Telepon:</strong> (021) 123-4567 (Hubungi Jam Kerja)</p>
+          <p><strong>Email:</strong> info@rajutkaryakonveksi.com</p>
+        </div>
+      </section>
+
+      <section class="contact-form-section">
+        <h2>Kirim Pesan</h2>
+        <form
+          action="https://formspree.io/f/xeorzpzr"
+          method="POST"
+          class="contact-form"
+        >
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="Nama_Pengirim" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="_replyto" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subjek</label>
+            <input type="text" id="subject" name="Subjek_Pesan" />
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan Anda</label>
+            <textarea
+              id="message"
+              name="Isi_Pesan"
+              rows="5"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="button primary">
+            Kirim Pesan & Konsultasi
+          </button>
+          <small style="display: block; margin-top: 10px"
+            >Anda akan diarahkan ke halaman konfirmasi Formspree.</small
+          >
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2025 CV RAJUT KARYA. Hak Cipta Dilindungi. | Berproduksi di
+        Banyumas, Indonesia
+      </p>
+    </footer>
+  </body>
+</html>
